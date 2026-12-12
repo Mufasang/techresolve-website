@@ -222,7 +222,7 @@ textarea{min-height:110px;resize:vertical}
       <label for="co">Company<input id="co" autocomplete="organization"></label>
     </div>
     <label for="need">What do you need help with?
-      <select id="need"><option>Custom CRM</option><option>Call centre (3CX, XCALLY, Issabel)</option><option>Remote IT support</option><option>Cybersecurity</option><option>Cloud setup or migration</option><option>Network setup in Nigeria</option><option>Not sure yet</option></select>
+      <select id="need"><option>Custom CRM</option><option>Call centre (3CX, XCALLY, Issabel)</option><option>Remote IT support</option><option>Cybersecurity</option><option>Cloud setup or migration</option><option>Network design and support</option><option>Not sure yet</option></select>
     </label>
     <label for="d">Tell us a bit more<textarea id="d" placeholder="e.g. Our office Wi-Fi drops every afternoon and we have 25 staff"></textarea></label>
     <button class="btn pri" type="submit">Send on WhatsApp</button>
@@ -247,7 +247,7 @@ const S=[
  ['#8fbcff','Remote IT support','Your outsourced IT department, on a monthly retainer you can plan around.',['Helpdesk for your staff by chat, call or remote session','Email, accounts and device management','Monthly health reports']],
  ['#e8452c','Cybersecurity','Keep attackers out and your data in, wherever your team works.',['Security reviews and hardening','Secure remote access and VPNs','Firewall configuration and monitoring']],
  ['#105fd3','Cloud setup and migration','Move your systems to the cloud and run them reliably, without surprise bills.',['Cloud migration and setup','Backups and disaster recovery','Containers and Kubernetes']],
- ['#eef1fb','Networks for offices in Nigeria','Have a team or branch in Nigeria? We design and install its network on the ground, so you do not have to manage it from abroad.',['Cabling, switching, routing and Wi-Fi','MikroTik, Cisco and Ubiquiti setups','Site surveys and coverage fixes']]
+ ['#eef1fb','Network design and support','Office networks planned, configured and monitored remotely, with on-site visits only when the job needs hands on the equipment.',['Routing, switching and Wi-Fi','MikroTik, Cisco and Ubiquiti setups','Remote monitoring and troubleshooting']]
 ];
 document.getElementById('svc').innerHTML=S.map(([c,t,p,l])=>`<article style="--c:${c}"><h3><i></i>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
 const P=[['Assess','We meet on a video call, look at your current setup and listen to what is going wrong.'],['Plan','You get a written plan with scope, timeline and a fixed quote.'],['Build','We set everything up remotely, test it and train your staff online.'],['Support','We stay on call and keep things healthy, with monthly check-ins.']];
