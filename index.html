@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TechResolve</title>
-<meta name="claude:search" content="Business website for TechResolve, an IT consultancy serving clients abroad and in Nigeria: custom CRM systems, cloud call centres on 3CX, XCALLY and Issabel, remote IT support, cybersecurity and cloud setup. Deep navy page with an illustrated systems diagram, service list, four-step process, experience and a contact form that opens WhatsApp. A consultancy landing page.">
+<meta name="claude:search" content="Business website for TechResolve, an IT consultancy serving clients abroad and in Nigeria: Google Workspace and Microsoft 365, custom CRM systems, cloud call centres on 3CX, XCALLY and Issabel, remote IT support, cybersecurity and cloud setup. Deep navy page with an illustrated systems diagram, service list, four-step process, experience and a contact form that opens WhatsApp. A consultancy landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -62,7 +62,7 @@ nav .btn{min-height:42px;color:var(--bg)}
 <section class="band" id="top"><div class="wrap hero">
   <div>
     <h1>IT consulting for your business, wherever you are</h1>
-    <p class="lede">TechResolve builds and runs the systems your business depends on, entirely online: custom CRMs, cloud call centres, IT support for your staff, and cybersecurity. Whether you are in London, Houston, Toronto or Lagos, you get one experienced consultant who answers.</p>
+    <p class="lede">TechResolve builds and runs the systems your business depends on, entirely online: Google Workspace and Microsoft 365, custom CRMs, cloud call centres, IT support for your staff, and cybersecurity. Whether you are in London, Houston, Toronto or Lagos, you get one experienced consultant who answers.</p>
     <div class="acts">
       <a class="btn pri" href="#contact">Book a free IT assessment</a>
       <a class="btn sec" href="#services">See what we do</a>
@@ -107,7 +107,7 @@ nav .btn{min-height:42px;color:var(--bg)}
     <ellipse cx="540" cy="186" rx="70" ry="8" fill="#09102b"/>
     <path d="M488 172 a26 26 0 0 1 8 -50 a38 38 0 0 1 72 -10 a30 30 0 0 1 30 46 a16 16 0 0 1 -8 14 z" fill="url(#cl)"/>
     <path d="M488 172 h102 a16 16 0 0 0 8 -14 c-20 10 -80 12 -110 14z" fill="#2c8c96"/>
-    <text x="545" y="80" text-anchor="middle">Cloud apps and CRM</text>
+    <text x="545" y="80" text-anchor="middle">Workspace, 365 and CRM</text>
     <!-- server rack -->
     <ellipse cx="540" cy="462" rx="56" ry="9" fill="#09102b"/>
     <rect x="500" y="340" width="80" height="120" rx="6" fill="#1d2a63"/>
@@ -127,6 +127,8 @@ nav .btn{min-height:42px;color:var(--bg)}
 .svc h3 i{flex:none;width:14px;height:14px;border-radius:4px;background:var(--c)}
 .svc p{color:var(--mute);margin-top:10px;max-width:46ch}
 .svc ul{margin:12px 0 0;padding-left:18px;color:var(--ink);font-size:15px}
+.svc article:last-child{grid-column:1/-1}
+.svc article:last-child ul{display:flex;flex-wrap:wrap;gap:4px 36px}
 </style>
 <section class="band" id="services"><div class="wrap">
   <h2>Services that work from anywhere</h2>
@@ -222,7 +224,7 @@ textarea{min-height:110px;resize:vertical}
       <label for="co">Company<input id="co" autocomplete="organization"></label>
     </div>
     <label for="need">What do you need help with?
-      <select id="need"><option>Custom CRM</option><option>Call centre (3CX, XCALLY, Issabel)</option><option>Remote IT support</option><option>Cybersecurity</option><option>Cloud setup or migration</option><option>Network design and support</option><option>Not sure yet</option></select>
+      <select id="need"><option>Google Workspace or Microsoft 365</option><option>Custom CRM</option><option>Call centre (3CX, XCALLY, Issabel)</option><option>Remote IT support</option><option>Cybersecurity</option><option>Cloud setup or migration</option><option>Network design and support</option><option>Not sure yet</option></select>
     </label>
     <label for="d">Tell us a bit more<textarea id="d" placeholder="e.g. Our office Wi-Fi drops every afternoon and we have 25 staff"></textarea></label>
     <button class="btn pri" type="submit">Send on WhatsApp</button>
@@ -242,6 +244,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-bet
 <script>
 {
 const S=[
+ ['#f7e463','Google Workspace and Microsoft 365','Business email, file sharing and collaboration set up properly, secured and managed for your team.',['Setup, custom-domain email and migration between providers','User, licence and device management','Multi-factor sign-in, backups and access policies']],
  ['#4fc1c6','Custom CRM systems','A CRM built around how your team sells, collects and follows up, set up and supported online.',['Sales, collections and customer records','Dashboards and reports','Migration from spreadsheets']],
  ['#ff9f43','Call centre and VoIP solutions','A complete call centre for your sales or support team, with calls routed, recorded and reported on. Already running for DebtRecuva, Rezolve Technologies, LASTMA and Cars45.',['3CX, XCALLY and Issabel deployment','SIP trunks from MTN, Glo, Airtel and T2, IP phones and IVR menus','Call recording, queues and CRM integration']],
  ['#8fbcff','Remote IT support','Your outsourced IT department, on a monthly retainer you can plan around.',['Helpdesk for your staff by chat, call or remote session','Email, accounts and device management','Monthly health reports']],
